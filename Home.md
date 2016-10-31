@@ -1,0 +1,10 @@
+Welcome to the Sydney-DataCake wiki!
+
+A recent article posted on the Garvin Institute's website has seen a seven-year-old boy, Alan, with a rare autoimmune disorder respond to treatment as a result of genetic testing. Research, published as recently as two weeks prior to the results of the testing, aided the process of identification of the phenotype and the affected gene. It is critical that clinicians can access and understand complex information to implement these innovative technologies to help patients like Alan.
+
+In Alan's case, his specialist was well supported by an established geneticist, yet this kind of partnership is unique. Most of the doctors that are ordering these tests do not have tailored support to assist in interpreting genetic tests. Technology could buffer these clinicians by helping them navigate and understand up to date reports.
+Genetic information is complex and as the new frontier in medicine, the current research quickly becomes obsolete.
+
+There is great potential to improve diagnostics when genomics is supporting clinical practice. However, there is so much uncertainty surrounding the results of the testing that several geneticists of a survey by the Genomic Education Working Group have expressed increases in workload due to the need to support medical specialists.
+Currently, genetic testing results are posted to clinicians and can contain information about variants that have not necessarily been confirmed as benign nor pathogenic. Instead, they are provided with over twenty-page-long lists of references which need to be individually searched for and reviewed. These references are in no particular order, and it could take weeks of hard work to sort through.
+Geneality" is a genomics database system that allows clinicians to navigate genetic information visually by recency, publication, gene, and phenotype or condition. It is a technology solution to overcome the hassle of researching the genetic results derived from genetic testing.
